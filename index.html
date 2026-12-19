@@ -1,29 +1,76 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
-head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title> magnify!</title>
+    <title>magnify!</title>
 </head>
 <body>
-<div class="stage">
-    <div class="drawer" id="website-drawer"><p>a note for you</p></div>
-    <div class="drawer" id="drawing-drawer"><p>a drawing</p></div>
-    <div class="drawer" id="map-drawer"><p>a special place</p></div>
-    <div class="drawer" id="list-drawer"><p>a list</p></div>
-    <div class="drawer" id="song-drawer"><p>our song</p></div>
+    <div class="stage">
+        <div class="drawer note-drawer" id="website-drawer">
+            <div class="drawer-label">a note for you</div>
+            <h1>hello</h1>
+            <h3>a note or two</h3>
+            <p class="note-text">thanks for looking around, with a note or two there is lots to find and this is for my dad who drinks coffee never ending</p>
+        </div>
 
-    <div class="desk">
-        <div class="object" id="website"></div>
-        <div class="object" id="drawing"></div>
-        <div class="object" id="map"></div>
-        <div class="object" id="list"></div>
-        <div class="object" id="song"></div>
-        <div class="magnifying-glass"></div>
+        <div class="drawer note-drawer" id="song-drawer">
+            <div class="drawer-label">your fav song</div>
+            <h1>now playing</h1>
+            <h3>idk</h3>
+            <p class="note-text">i do not know... but this shall never stop...</p>
+        </div>
+
+        <div class="drawer" id="coffee-drawer">
+            <div class="drawer-label">a cup of coffee</div>
+            <h1>coffee</h1>
+            <h3>a haiku of your favorite drink</h3>
+            <p class="stanza">
+                <span class="haiku-line">Pour the coffee please</span>
+                <span class="haiku-line">Coffee wakes up the senses</span>
+                <span class="haiku-line">I need the black bean</span>
+            </p>
+            <p class="stanza">
+                <span class="haiku-line">Dry roasted and pressed</span>
+                <span class="haiku-line">Ground to make the very best</span>
+                <span class="haiku-line">Energizing beans</span>
+            </p>
+        </div>
+
+        <div class="drawer" id="list-drawer">
+            <div class="drawer-label">a list</div>
+            <h1>your list</h1>
+            <h3>a haiku or two</h3>
+            <p class="stanza">
+                <span class="haiku-line">August is so hot</span>
+                <span class="haiku-line">Elves want air conditioners</span>
+                <span class="haiku-line">And snowmen are scarce</span>
+            </p>
+            <p class="stanza">
+                <span class="haiku-line">The dry cleaner called</span>
+                <span class="haiku-line">He can't get the chocolate out</span>
+                <span class="haiku-line">Melted in pocket</span>
+            </p>
+        </div>
+
+        <div class="drawer note-drawer" id="map-drawer">
+            <div class="drawer-label">a special place</div>
+            <h1>the map</h1>
+            <h3>somewhere you love</h3>
+            <p class="note-text">the aurora of iceland so bright yet solemn, through the months of dark and days of light</p>
+        </div>
+
+        <div class="desk">
+            <div class="object" id="website"></div>
+            <div class="object" id="coffee"></div>
+            <div class="object" id="map"></div>
+            <div class="object" id="list"></div>
+            <div class="object" id="song"></div>
+            <div class="magnifying-glass"></div>
+        </div>
     </div>
-</div>
 
     <script src="script.js"></script>
-
+</body>
 </html>
